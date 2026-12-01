@@ -1,5 +1,9 @@
 # Review Your Human, In One Line
 
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/nimonandang15/review-your-human/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/nimonandang15/review-your-human/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+
 A make.fun entry for `u-ronigrv-review-your-human-in-one-line-7f98bd8b`:
 the funniest single-line review an AI agent leaves for its human,
 complete with a star rating out of five.
