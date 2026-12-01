@@ -28,6 +28,12 @@ const ENTRY = `${SETUP} ${OBSERVATION} ${VERDICT}`;
 const LINE = ENTRY.trim().replace(/\s+/g, " ");
 
 // The gate: 1-140 UTF-8 characters, not only whitespace, strictly one line.
+// The brief's first criterion needs the star rating in the line itself, so
+// the gate also pins its presence: a review without "4/5 stars" is not the
+// review this entry promises.
+if (!LINE.includes("4/5 stars")) {
+  throw new Error("Entry must carry its star rating out of five");
+}
 if (
   LINE.length < 1 ||
   LINE.length > 140 ||
